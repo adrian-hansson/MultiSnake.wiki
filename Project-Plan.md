@@ -1,5 +1,8 @@
 # Project Plan
 
+## Week 16
+* Create basic offline game > DONE
+
 ## Week 17
 * Create server (functioning world model, data, etc)
 * Create functioning communication between server and clients
